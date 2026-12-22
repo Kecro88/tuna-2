@@ -1,5 +1,5 @@
 filelock==3.16.1
-geopy==2.4.1
+geopy==2.5.0
 jieba==0.42.1
 nltk==3.9.1
 numpy==1.26.4
